@@ -1239,7 +1239,7 @@
               "x": 40,
               "y": 60,
               "width": 860,
-              "height": 60,
+              "height": 45,
               "zIndex": 0,
               "opacity": 1,
               "rotation": 0
@@ -1300,7 +1300,7 @@
               "x": 42,
               "y": 125,
               "width": 860,
-              "height": 41,
+              "height": 26,
               "zIndex": 1,
               "opacity": 1,
               "rotation": 0
@@ -2439,7 +2439,31 @@
               "id": "obj_c5e21446-8275-4747-83c2-28c7755a9e57",
               "name": "Text Box 8",
               "type": "text",
-              "style": {},
+              "style": {
+                "fill": "#f4faf9",
+                "stroke": "#0b5d6b",
+                "fillImage": null,
+                "strokeCap": "round",
+                "strokeDash": null,
+                "strokeJoin": "round",
+                "cornerRadii": {
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomLeft": 0,
+                  "bottomRight": 0
+                },
+                "fillTexture": null,
+                "strokeWidth": 1.5,
+                "cornerRadius": 0,
+                "effectShadow": null,
+                "fillGradient": null,
+                "strokeGradient": null,
+                "cornerRadiusMode": "uniform",
+                "cornerUsePercent": false,
+                "fillTextureImage": null,
+                "strokeTransparency": 0,
+                "fillSlideBackground": false
+              },
               "locked": false,
               "states": [
                 {
@@ -2474,26 +2498,57 @@
                 }
               },
               "content": {
-                "fill": "#e4f2ec",
-                "html": "<p><span style=\"color: rgb(19, 78, 74); font-family: &quot;Open Sans&quot;; font-size: 20px;\">Get ready exactly what the approved work order says.</span></p><p><span style=\"color: rgb(19, 78, 74); font-family: &quot;Open Sans&quot;; font-size: 20px;\">• Right product, right equipment, right amount for this job.</span></p><p><span style=\"color: rgb(19, 78, 74); font-family: &quot;Open Sans&quot;; font-size: 20px;\">• Nothing is prepared 'just in case' or 'for later'.</span></p>",
-                "text": "Get ready exactly what the approved work order says.\n\n• Right product, right equipment, right amount for this job.\n\n• Nothing is prepared 'just in case' or 'for later'.",
+                "fill": "#f4faf9",
+                "html": "<p><span style=\"color: rgb(19, 78, 74); font-family: &quot;Open Sans&quot;; font-size: 22px;\"><strong>Prepare</strong></span></p><p><span style=\"color: rgb(19, 78, 74); font-family: &quot;Open Sans&quot;; font-size: 20px;\">Get ready exactly what the approved work order says.</span></p><p><span style=\"color: rgb(19, 78, 74); font-family: &quot;Open Sans&quot;; font-size: 20px;\">• Right product, right equipment, right amount for this job.</span></p><p><span style=\"color: rgb(19, 78, 74); font-family: &quot;Open Sans&quot;; font-size: 20px;\">• Nothing is prepared 'just in case' or 'for later'.</span></p>",
+                "text": "Prepare\n\nGet ready exactly what the approved work order says.\n\n• Right product, right equipment, right amount for this job.\n\n• Nothing is prepared 'just in case' or 'for later'.",
                 "color": "#134e4a",
-                "label": "Get ready exactly what the approved work order says.\n\n• Right product, right equipment, right amount for this job.\n\n• Nothing is prepared 'just in case' or 'for later'.",
-                "fontSize": 20,
+                "label": "Prepare\n\nGet ready exactly what the approved work order says.\n\n• Right product, right equipment, right amount for this job.\n\n• Nothing is prepared 'just in case' or 'for later'.",
+                "stroke": "#0b5d6b",
+                "autofit": "fixed",
+                "fontSize": 22,
                 "fillImage": null,
+                "strokeCap": "round",
                 "fontFamily": "Open Sans",
+                "paddingTop": 22,
+                "strokeDash": null,
+                "strokeJoin": "round",
+                "cornerRadii": {
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomLeft": 0,
+                  "bottomRight": 0
+                },
                 "fillTexture": null,
+                "paddingLeft": 30,
+                "strokeWidth": 1.5,
+                "cornerRadius": 0,
+                "effectShadow": null,
                 "fillGradient": null,
-                "fillTextureImage": null
+                "paddingRight": 24,
+                "paddingBottom": 5,
+                "textDirection": "ltr",
+                "verticalAlign": "top",
+                "pictureRecolor": "none",
+                "strokeGradient": null,
+                "pictureContrast": 0,
+                "cornerRadiusMode": "uniform",
+                "cornerUsePercent": false,
+                "fillTextureImage": null,
+                "overflowHandling": "scroll",
+                "pictureBlendMode": "normal",
+                "pictureBlendColor": "#5b9bd5",
+                "pictureBrightness": 0,
+                "strokeTransparency": 0,
+                "fillSlideBackground": false
               },
               "visible": true,
               "parentId": null,
               "triggers": [],
               "transform": {
                 "x": 40,
-                "y": 250,
-                "width": 840,
-                "height": 190,
+                "y": 276,
+                "width": 900,
+                "height": 300,
                 "zIndex": 0,
                 "opacity": 1,
                 "rotation": 0
@@ -2506,7 +2561,7 @@
               "name": "Text Box 9",
               "type": "text",
               "style": {
-                "fill": "#e6f4f1",
+                "fill": "#0b5d6b",
                 "fillImage": null,
                 "fillTexture": null,
                 "fillGradient": null,
@@ -2547,10 +2602,10 @@
               },
               "content": {
                 "bold": true,
-                "fill": "#e6f4f1",
-                "html": "<p><span style=\"color: rgb(14, 116, 144); font-family: &quot;Open Sans&quot;; font-size: 18px;\"><strong>Company practice</strong></span></p>",
+                "fill": "#0b5d6b",
+                "html": "<p><span style=\"color: rgb(255, 255, 255); font-family: &quot;Open Sans&quot;; font-size: 18px;\"><strong>Company practice</strong></span></p>",
                 "text": "Company practice",
-                "color": "#0e7490",
+                "color": "#ffffff",
                 "label": "Company practice",
                 "fontSize": 18,
                 "fillImage": null,
@@ -2564,11 +2619,269 @@
               "parentId": null,
               "triggers": [],
               "transform": {
-                "x": 60,
-                "y": 395,
-                "width": 230,
-                "height": 43,
+                "x": 70,
+                "y": 524,
+                "width": 210,
+                "height": 36,
                 "zIndex": 1,
+                "opacity": 1,
+                "rotation": 0
+              },
+              "currentState": "normal",
+              "initialState": "normal"
+            },
+            {
+              "id": "obj_911db935-937a-4463-8f0d-f5e825520d73",
+              "name": "Text Box 10",
+              "type": "text",
+              "style": {
+                "fill": "#f4faf9",
+                "fillImage": null,
+                "fillTexture": null,
+                "fillGradient": null,
+                "fillTextureImage": null
+              },
+              "locked": false,
+              "states": [
+                {
+                  "id": "state_7669c8a0-2d92-4dad-bcbb-8cd319b414a7",
+                  "name": "normal",
+                  "style": {},
+                  "isDefault": true
+                }
+              ],
+              "timing": {
+                "exit": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "startMs": 0,
+                "emphasis": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "entrance": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "durationMs": 25000,
+                "motionPath": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                }
+              },
+              "content": {
+                "bold": false,
+                "fill": "#f4faf9",
+                "html": "<p>Pest Academy procedure, not a legal requirement.</p>",
+                "text": "Pest Academy procedure, not a legal requirement.",
+                "color": "#222a35",
+                "label": "Pest Academy procedure, not a legal requirement.",
+                "fontSize": 18,
+                "fillImage": null,
+                "fontFamily": "Open Sans",
+                "fontWeight": "normal",
+                "fillTexture": null,
+                "fillGradient": null,
+                "fillTextureImage": null
+              },
+              "visible": true,
+              "parentId": null,
+              "triggers": [],
+              "transform": {
+                "x": 290,
+                "y": 524,
+                "width": 630,
+                "height": 41,
+                "zIndex": 2,
+                "opacity": 1,
+                "rotation": 0
+              },
+              "currentState": "normal",
+              "initialState": "normal"
+            },
+            {
+              "id": "obj_732b546a-f24e-4014-aa23-7344f6524e34",
+              "name": "Text Box 11",
+              "type": "text",
+              "style": {
+                "fill": "#0b5d6b",
+                "stroke": "transparent",
+                "fillImage": null,
+                "strokeCap": "round",
+                "strokeDash": null,
+                "strokeJoin": "round",
+                "cornerRadii": {
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomLeft": 0,
+                  "bottomRight": 0
+                },
+                "fillTexture": null,
+                "strokeWidth": 0,
+                "cornerRadius": 0,
+                "effectShadow": null,
+                "fillGradient": null,
+                "strokeGradient": null,
+                "cornerRadiusMode": "uniform",
+                "cornerUsePercent": false,
+                "fillTextureImage": null,
+                "strokeTransparency": 0,
+                "fillSlideBackground": false
+              },
+              "locked": false,
+              "states": [
+                {
+                  "id": "state_d4068c8f-21ce-4039-99de-19359c6acf45",
+                  "name": "normal",
+                  "style": {},
+                  "isDefault": true
+                }
+              ],
+              "timing": {
+                "exit": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "startMs": 0,
+                "emphasis": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "entrance": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "durationMs": 25000,
+                "motionPath": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                }
+              },
+              "content": {
+                "bold": true,
+                "fill": "#0b5d6b",
+                "html": "<p style=\"text-align: center;\">Prepare</p>",
+                "text": "Prepare",
+                "align": "center",
+                "color": "#ffffff",
+                "label": "Prepare",
+                "stroke": "transparent",
+                "autofit": "fixed",
+                "fontSize": 20,
+                "fillImage": null,
+                "strokeCap": "round",
+                "textAlign": "center",
+                "fontFamily": "Open Sans",
+                "fontWeight": "bold",
+                "paddingTop": 5,
+                "strokeDash": null,
+                "strokeJoin": "round",
+                "cornerRadii": {
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomLeft": 0,
+                  "bottomRight": 0
+                },
+                "fillTexture": null,
+                "paddingLeft": 10,
+                "strokeWidth": 0,
+                "cornerRadius": 0,
+                "effectShadow": null,
+                "fillGradient": null,
+                "paddingRight": 10,
+                "paddingBottom": 5,
+                "textDirection": "ltr",
+                "verticalAlign": "middle",
+                "pictureRecolor": "none",
+                "strokeGradient": null,
+                "pictureContrast": 0,
+                "cornerRadiusMode": "uniform",
+                "cornerUsePercent": false,
+                "fillTextureImage": null,
+                "overflowHandling": "scroll",
+                "pictureBlendMode": "normal",
+                "pictureBlendColor": "#5b9bd5",
+                "pictureBrightness": 0,
+                "strokeTransparency": 0,
+                "fillSlideBackground": false
+              },
+              "visible": true,
+              "parentId": null,
+              "triggers": [],
+              "transform": {
+                "x": 40,
+                "y": 190,
+                "width": 200,
+                "height": 64,
+                "zIndex": 3,
+                "opacity": 1,
+                "rotation": 0
+              },
+              "currentState": "normal",
+              "initialState": "normal"
+            },
+            {
+              "id": "obj_90f2830b-3861-4180-ba3d-e22e142911ea",
+              "name": "Image 6",
+              "type": "image",
+              "style": {},
+              "locked": false,
+              "states": [
+                {
+                  "id": "state_4ecd0486-ed9d-46b9-bd31-25c24f9c0638",
+                  "name": "normal",
+                  "style": {},
+                  "isDefault": true
+                }
+              ],
+              "timing": {
+                "exit": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "startMs": 0,
+                "emphasis": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "entrance": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "durationMs": 25000,
+                "motionPath": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                }
+              },
+              "content": {
+                "alt": "user_FFFFFF.png",
+                "src": "https://athena-user-assets.s3.eu-north-1.amazonaws.com/allAthenaAssets/c4f46ec2-e4c6-4439-9b68-82c0a21dce73.png",
+                "is360": false,
+                "assetId": "526e12d9-9b05-4d04-a679-0d9b7e1d66d2"
+              },
+              "visible": true,
+              "parentId": null,
+              "triggers": [],
+              "transform": {
+                "x": 56,
+                "y": 206,
+                "width": 32,
+                "height": 32,
+                "zIndex": 4,
                 "opacity": 1,
                 "rotation": 0
               },
@@ -2596,14 +2909,38 @@
           "name": "L_Check",
           "objects": [
             {
-              "id": "obj_62111a27-e472-4a17-bb67-7b97261c2fa2",
-              "name": "Text Box 8",
+              "id": "obj_dc9c1b13-95a7-49b4-8c2b-76f70d5c2708",
+              "name": "Text Box 12",
               "type": "text",
-              "style": {},
+              "style": {
+                "fill": "#f4faf9",
+                "stroke": "#0b5d6b",
+                "fillImage": null,
+                "strokeCap": "round",
+                "strokeDash": null,
+                "strokeJoin": "round",
+                "cornerRadii": {
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomLeft": 0,
+                  "bottomRight": 0
+                },
+                "fillTexture": null,
+                "strokeWidth": 1.5,
+                "cornerRadius": 0,
+                "effectShadow": null,
+                "fillGradient": null,
+                "strokeGradient": null,
+                "cornerRadiusMode": "uniform",
+                "cornerUsePercent": false,
+                "fillTextureImage": null,
+                "strokeTransparency": 0,
+                "fillSlideBackground": false
+              },
               "locked": false,
               "states": [
                 {
-                  "id": "state_d5ddc34c-f2cc-44a0-9899-71e48d9749a7",
+                  "id": "state_e8a795d8-5b47-4c0a-a210-cde5f588701a",
                   "name": "normal",
                   "style": {},
                   "isDefault": true
@@ -2634,26 +2971,57 @@
                 }
               },
               "content": {
-                "fill": "#e4f2ec",
-                "html": "<p><span style=\"color: rgb(19, 78, 74);\">Take a second look before anything leaves the bench.</span></p><p><span style=\"color: rgb(19, 78, 74);\">• Work order, label and container all say the same thing.</span></p><p><span style=\"color: rgb(19, 78, 74);\">• You check your own preparation first.</span></p>",
-                "text": "Take a second look before anything leaves the bench.\n\n• Work order, label and container all say the same thing.\n\n• You check your own preparation first.",
+                "fill": "#f4faf9",
+                "html": "<p><span style=\"color: rgb(19, 78, 74); font-family: &quot;Open Sans&quot;; font-size: 22px;\"><strong>Check</strong></span></p><p><span style=\"color: rgb(19, 78, 74); font-family: &quot;Open Sans&quot;; font-size: 20px;\">Take a second look before anything leaves the bench.</span></p><p><span style=\"color: rgb(19, 78, 74); font-family: &quot;Open Sans&quot;; font-size: 20px;\">• Work order, label and container all say the same thing.</span></p><p><span style=\"color: rgb(19, 78, 74); font-family: &quot;Open Sans&quot;; font-size: 20px;\">• You check your own preparation first.</span></p>",
+                "text": "Check\n\nTake a second look before anything leaves the bench.\n\n• Work order, label and container all say the same thing.\n\n• You check your own preparation first.",
                 "color": "#134e4a",
-                "label": "Take a second look before anything leaves the bench.\n\n• Work order, label and container all say the same thing.\n\n• You check your own preparation first.",
-                "fontSize": 20,
+                "label": "Check\n\nTake a second look before anything leaves the bench.\n\n• Work order, label and container all say the same thing.\n\n• You check your own preparation first.",
+                "stroke": "#0b5d6b",
+                "autofit": "fixed",
+                "fontSize": 22,
                 "fillImage": null,
+                "strokeCap": "round",
                 "fontFamily": "Open Sans",
+                "paddingTop": 22,
+                "strokeDash": null,
+                "strokeJoin": "round",
+                "cornerRadii": {
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomLeft": 0,
+                  "bottomRight": 0
+                },
                 "fillTexture": null,
+                "paddingLeft": 30,
+                "strokeWidth": 1.5,
+                "cornerRadius": 0,
+                "effectShadow": null,
                 "fillGradient": null,
-                "fillTextureImage": null
+                "paddingRight": 24,
+                "paddingBottom": 5,
+                "textDirection": "ltr",
+                "verticalAlign": "top",
+                "pictureRecolor": "none",
+                "strokeGradient": null,
+                "pictureContrast": 0,
+                "cornerRadiusMode": "uniform",
+                "cornerUsePercent": false,
+                "fillTextureImage": null,
+                "overflowHandling": "scroll",
+                "pictureBlendMode": "normal",
+                "pictureBlendColor": "#5b9bd5",
+                "pictureBrightness": 0,
+                "strokeTransparency": 0,
+                "fillSlideBackground": false
               },
               "visible": true,
               "parentId": null,
               "triggers": [],
               "transform": {
                 "x": 40,
-                "y": 250,
-                "width": 840,
-                "height": 95,
+                "y": 276,
+                "width": 900,
+                "height": 300,
                 "zIndex": 0,
                 "opacity": 1,
                 "rotation": 0
@@ -2662,11 +3030,11 @@
               "initialState": "normal"
             },
             {
-              "id": "obj_814c9471-d682-4722-a059-d1942f71de5a",
-              "name": "Text Box 9",
+              "id": "obj_2417ef3c-a4dc-4bcf-bbac-d081c3efb50c",
+              "name": "Text Box 13",
               "type": "text",
               "style": {
-                "fill": "#e6f4f1",
+                "fill": "#0b5d6b",
                 "fillImage": null,
                 "fillTexture": null,
                 "fillGradient": null,
@@ -2675,7 +3043,7 @@
               "locked": false,
               "states": [
                 {
-                  "id": "state_0a9bba65-dd9d-4311-8422-12aec7639481",
+                  "id": "state_850ff818-76fa-45e4-9ff2-90cf0b9e8314",
                   "name": "normal",
                   "style": {},
                   "isDefault": true
@@ -2707,10 +3075,10 @@
               },
               "content": {
                 "bold": true,
-                "fill": "#e6f4f1",
-                "html": "<p><span style=\"color: rgb(14, 116, 144); font-family: &quot;Open Sans&quot;; font-size: 18px;\"><strong>Company practice</strong></span></p>",
+                "fill": "#0b5d6b",
+                "html": "<p><span style=\"color: rgb(255, 255, 255); font-family: &quot;Open Sans&quot;; font-size: 18px;\"><strong>Company practice</strong></span></p>",
                 "text": "Company practice",
-                "color": "#0e7490",
+                "color": "#ffffff",
                 "label": "Company practice",
                 "fontSize": 18,
                 "fillImage": null,
@@ -2724,11 +3092,269 @@
               "parentId": null,
               "triggers": [],
               "transform": {
-                "x": 60,
-                "y": 395,
-                "width": 230,
-                "height": 43,
+                "x": 70,
+                "y": 524,
+                "width": 210,
+                "height": 36,
                 "zIndex": 1,
+                "opacity": 1,
+                "rotation": 0
+              },
+              "currentState": "normal",
+              "initialState": "normal"
+            },
+            {
+              "id": "obj_89a338f4-2437-41d1-a7d8-bf88a24a4fcc",
+              "name": "Text Box 14",
+              "type": "text",
+              "style": {
+                "fill": "#f4faf9",
+                "fillImage": null,
+                "fillTexture": null,
+                "fillGradient": null,
+                "fillTextureImage": null
+              },
+              "locked": false,
+              "states": [
+                {
+                  "id": "state_9298b90c-3a28-49a6-9442-3dfb8c93fbf2",
+                  "name": "normal",
+                  "style": {},
+                  "isDefault": true
+                }
+              ],
+              "timing": {
+                "exit": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "startMs": 0,
+                "emphasis": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "entrance": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "durationMs": 25000,
+                "motionPath": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                }
+              },
+              "content": {
+                "bold": false,
+                "fill": "#f4faf9",
+                "html": "<p>Pest Academy procedure, not a legal requirement.</p>",
+                "text": "Pest Academy procedure, not a legal requirement.",
+                "color": "#222a35",
+                "label": "Pest Academy procedure, not a legal requirement.",
+                "fontSize": 18,
+                "fillImage": null,
+                "fontFamily": "Open Sans",
+                "fontWeight": "normal",
+                "fillTexture": null,
+                "fillGradient": null,
+                "fillTextureImage": null
+              },
+              "visible": true,
+              "parentId": null,
+              "triggers": [],
+              "transform": {
+                "x": 290,
+                "y": 524,
+                "width": 630,
+                "height": 41,
+                "zIndex": 2,
+                "opacity": 1,
+                "rotation": 0
+              },
+              "currentState": "normal",
+              "initialState": "normal"
+            },
+            {
+              "id": "obj_5983c136-76b7-4903-a279-c24a3b07a2ec",
+              "name": "Text Box 15",
+              "type": "text",
+              "style": {
+                "fill": "#0b5d6b",
+                "stroke": "transparent",
+                "fillImage": null,
+                "strokeCap": "round",
+                "strokeDash": null,
+                "strokeJoin": "round",
+                "cornerRadii": {
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomLeft": 0,
+                  "bottomRight": 0
+                },
+                "fillTexture": null,
+                "strokeWidth": 0,
+                "cornerRadius": 0,
+                "effectShadow": null,
+                "fillGradient": null,
+                "strokeGradient": null,
+                "cornerRadiusMode": "uniform",
+                "cornerUsePercent": false,
+                "fillTextureImage": null,
+                "strokeTransparency": 0,
+                "fillSlideBackground": false
+              },
+              "locked": false,
+              "states": [
+                {
+                  "id": "state_46d1681a-c18f-4c36-9756-a91fcbb62d62",
+                  "name": "normal",
+                  "style": {},
+                  "isDefault": true
+                }
+              ],
+              "timing": {
+                "exit": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "startMs": 0,
+                "emphasis": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "entrance": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "durationMs": 25000,
+                "motionPath": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                }
+              },
+              "content": {
+                "bold": true,
+                "fill": "#0b5d6b",
+                "html": "<p>Check</p>",
+                "text": "Check",
+                "align": "center",
+                "color": "#ffffff",
+                "label": "Check",
+                "stroke": "transparent",
+                "autofit": "fixed",
+                "fontSize": 20,
+                "fillImage": null,
+                "strokeCap": "round",
+                "textAlign": "center",
+                "fontFamily": "Open Sans",
+                "fontWeight": "bold",
+                "paddingTop": 5,
+                "strokeDash": null,
+                "strokeJoin": "round",
+                "cornerRadii": {
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomLeft": 0,
+                  "bottomRight": 0
+                },
+                "fillTexture": null,
+                "paddingLeft": 10,
+                "strokeWidth": 0,
+                "cornerRadius": 0,
+                "effectShadow": null,
+                "fillGradient": null,
+                "paddingRight": 10,
+                "paddingBottom": 5,
+                "textDirection": "ltr",
+                "verticalAlign": "middle",
+                "pictureRecolor": "none",
+                "strokeGradient": null,
+                "pictureContrast": 0,
+                "cornerRadiusMode": "uniform",
+                "cornerUsePercent": false,
+                "fillTextureImage": null,
+                "overflowHandling": "scroll",
+                "pictureBlendMode": "normal",
+                "pictureBlendColor": "#5b9bd5",
+                "pictureBrightness": 0,
+                "strokeTransparency": 0,
+                "fillSlideBackground": false
+              },
+              "visible": true,
+              "parentId": null,
+              "triggers": [],
+              "transform": {
+                "x": 260,
+                "y": 190,
+                "width": 200,
+                "height": 64,
+                "zIndex": 3,
+                "opacity": 1,
+                "rotation": 0
+              },
+              "currentState": "normal",
+              "initialState": "normal"
+            },
+            {
+              "id": "obj_2463b556-3af4-4812-9e7f-84cfd0d2a136",
+              "name": "Image 7",
+              "type": "image",
+              "style": {},
+              "locked": false,
+              "states": [
+                {
+                  "id": "state_9108c271-c85f-4702-aa2e-fe8bce479d52",
+                  "name": "normal",
+                  "style": {},
+                  "isDefault": true
+                }
+              ],
+              "timing": {
+                "exit": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "startMs": 0,
+                "emphasis": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "entrance": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "durationMs": 25000,
+                "motionPath": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                }
+              },
+              "content": {
+                "alt": "magnifier-bold_FFFFFF.png",
+                "src": "https://athena-user-assets.s3.eu-north-1.amazonaws.com/allAthenaAssets/04f13329-286a-4bb0-a103-fdafb7ff4a60.png",
+                "is360": false,
+                "assetId": "54932d2e-c8f3-4483-a4e7-85f9280d0edc"
+              },
+              "visible": true,
+              "parentId": null,
+              "triggers": [],
+              "transform": {
+                "x": 276,
+                "y": 206,
+                "width": 32,
+                "height": 32,
+                "zIndex": 4,
                 "opacity": 1,
                 "rotation": 0
               },
@@ -2756,14 +3382,38 @@
           "name": "L_Release",
           "objects": [
             {
-              "id": "obj_f29ceea9-5a44-464a-afb4-1c0303971c21",
-              "name": "Text Box 8",
+              "id": "obj_0de39654-09b3-45d3-b3a3-5ca2cd1043ff",
+              "name": "Text Box 16",
               "type": "text",
-              "style": {},
+              "style": {
+                "fill": "#f4faf9",
+                "stroke": "#0b5d6b",
+                "fillImage": null,
+                "strokeCap": "round",
+                "strokeDash": null,
+                "strokeJoin": "round",
+                "cornerRadii": {
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomLeft": 0,
+                  "bottomRight": 0
+                },
+                "fillTexture": null,
+                "strokeWidth": 1.5,
+                "cornerRadius": 0,
+                "effectShadow": null,
+                "fillGradient": null,
+                "strokeGradient": null,
+                "cornerRadiusMode": "uniform",
+                "cornerUsePercent": false,
+                "fillTextureImage": null,
+                "strokeTransparency": 0,
+                "fillSlideBackground": false
+              },
               "locked": false,
               "states": [
                 {
-                  "id": "state_3b5e5191-81ec-4371-ac97-5933cb9995ac",
+                  "id": "state_17ecebee-3f67-471d-874b-2620d54e5460",
                   "name": "normal",
                   "style": {},
                   "isDefault": true
@@ -2794,26 +3444,57 @@
                 }
               },
               "content": {
-                "fill": "#e4f2ec",
-                "html": "<p><span style=\"color: rgb(19, 78, 74);\">Release means: everything is in place and you say so.</span></p><p><span style=\"color: rgb(19, 78, 74);\">• Authorized, checked, notice ready. Then hand over.</span></p><p><span style=\"color: rgb(19, 78, 74);\">• If one item is missing, you do not release.</span></p>",
-                "text": "Release means: everything is in place and you say so.\n\n• Authorized, checked, notice ready. Then hand over.\n\n• If one item is missing, you do not release.",
+                "fill": "#f4faf9",
+                "html": "<p><span style=\"color: rgb(19, 78, 74); font-family: &quot;Open Sans&quot;; font-size: 22px;\"><strong>Release</strong></span></p><p><span style=\"color: rgb(19, 78, 74); font-family: &quot;Open Sans&quot;; font-size: 20px;\">Release means: everything is in place and you say so.</span></p><p><span style=\"color: rgb(19, 78, 74); font-family: &quot;Open Sans&quot;; font-size: 20px;\">• Authorized, checked, notice ready. Then hand over.</span></p><p><span style=\"color: rgb(19, 78, 74); font-family: &quot;Open Sans&quot;; font-size: 20px;\">• If one item is missing, you do not release.</span></p>",
+                "text": "Release\n\nRelease means: everything is in place and you say so.\n\n• Authorized, checked, notice ready. Then hand over.\n\n• If one item is missing, you do not release.",
                 "color": "#134e4a",
-                "label": "Release means: everything is in place and you say so.\n\n• Authorized, checked, notice ready. Then hand over.\n\n• If one item is missing, you do not release.",
-                "fontSize": 20,
+                "label": "Release\n\nRelease means: everything is in place and you say so.\n\n• Authorized, checked, notice ready. Then hand over.\n\n• If one item is missing, you do not release.",
+                "stroke": "#0b5d6b",
+                "autofit": "fixed",
+                "fontSize": 22,
                 "fillImage": null,
+                "strokeCap": "round",
                 "fontFamily": "Open Sans",
+                "paddingTop": 22,
+                "strokeDash": null,
+                "strokeJoin": "round",
+                "cornerRadii": {
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomLeft": 0,
+                  "bottomRight": 0
+                },
                 "fillTexture": null,
+                "paddingLeft": 30,
+                "strokeWidth": 1.5,
+                "cornerRadius": 0,
+                "effectShadow": null,
                 "fillGradient": null,
-                "fillTextureImage": null
+                "paddingRight": 24,
+                "paddingBottom": 5,
+                "textDirection": "ltr",
+                "verticalAlign": "top",
+                "pictureRecolor": "none",
+                "strokeGradient": null,
+                "pictureContrast": 0,
+                "cornerRadiusMode": "uniform",
+                "cornerUsePercent": false,
+                "fillTextureImage": null,
+                "overflowHandling": "scroll",
+                "pictureBlendMode": "normal",
+                "pictureBlendColor": "#5b9bd5",
+                "pictureBrightness": 0,
+                "strokeTransparency": 0,
+                "fillSlideBackground": false
               },
               "visible": true,
               "parentId": null,
               "triggers": [],
               "transform": {
                 "x": 40,
-                "y": 250,
-                "width": 840,
-                "height": 95,
+                "y": 276,
+                "width": 900,
+                "height": 300,
                 "zIndex": 0,
                 "opacity": 1,
                 "rotation": 0
@@ -2822,11 +3503,11 @@
               "initialState": "normal"
             },
             {
-              "id": "obj_f482fa5a-1e6d-49dc-bbfa-ab8a81f9b7a6",
-              "name": "Text Box 9",
+              "id": "obj_5d65b1fb-3fa5-46fd-ad1c-a8f6429ee7dc",
+              "name": "Text Box 17",
               "type": "text",
               "style": {
-                "fill": "#e6f4f1",
+                "fill": "#0b5d6b",
                 "fillImage": null,
                 "fillTexture": null,
                 "fillGradient": null,
@@ -2835,7 +3516,7 @@
               "locked": false,
               "states": [
                 {
-                  "id": "state_8350bb26-9a6c-4f96-82f8-7c0bceedbe49",
+                  "id": "state_bfef24b3-fb51-4b6d-9cb2-e87b8ad3cd5a",
                   "name": "normal",
                   "style": {},
                   "isDefault": true
@@ -2867,10 +3548,10 @@
               },
               "content": {
                 "bold": true,
-                "fill": "#e6f4f1",
-                "html": "<p><span style=\"color: rgb(14, 116, 144); font-family: &quot;Open Sans&quot;; font-size: 18px;\"><strong>Company practice</strong></span></p>",
+                "fill": "#0b5d6b",
+                "html": "<p><span style=\"color: rgb(255, 255, 255); font-family: &quot;Open Sans&quot;; font-size: 18px;\"><strong>Company practice</strong></span></p>",
                 "text": "Company practice",
-                "color": "#0e7490",
+                "color": "#ffffff",
                 "label": "Company practice",
                 "fontSize": 18,
                 "fillImage": null,
@@ -2884,11 +3565,221 @@
               "parentId": null,
               "triggers": [],
               "transform": {
-                "x": 60,
-                "y": 395,
-                "width": 230,
-                "height": 43,
+                "x": 70,
+                "y": 524,
+                "width": 210,
+                "height": 36,
                 "zIndex": 1,
+                "opacity": 1,
+                "rotation": 0
+              },
+              "currentState": "normal",
+              "initialState": "normal"
+            },
+            {
+              "id": "obj_4d68423b-d44b-48c4-aa99-d750e8f13735",
+              "name": "Text Box 18",
+              "type": "text",
+              "style": {
+                "fill": "#f4faf9",
+                "fillImage": null,
+                "fillTexture": null,
+                "fillGradient": null,
+                "fillTextureImage": null
+              },
+              "locked": false,
+              "states": [
+                {
+                  "id": "state_f94db782-0d41-4910-9903-022b79850057",
+                  "name": "normal",
+                  "style": {},
+                  "isDefault": true
+                }
+              ],
+              "timing": {
+                "exit": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "startMs": 0,
+                "emphasis": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "entrance": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "durationMs": 25000,
+                "motionPath": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                }
+              },
+              "content": {
+                "bold": false,
+                "fill": "#f4faf9",
+                "html": "<p>Pest Academy procedure, not a legal requirement.</p>",
+                "text": "Pest Academy procedure, not a legal requirement.",
+                "color": "#222a35",
+                "label": "Pest Academy procedure, not a legal requirement.",
+                "fontSize": 18,
+                "fillImage": null,
+                "fontFamily": "Open Sans",
+                "fontWeight": "normal",
+                "fillTexture": null,
+                "fillGradient": null,
+                "fillTextureImage": null
+              },
+              "visible": true,
+              "parentId": null,
+              "triggers": [],
+              "transform": {
+                "x": 290,
+                "y": 524,
+                "width": 630,
+                "height": 41,
+                "zIndex": 2,
+                "opacity": 1,
+                "rotation": 0
+              },
+              "currentState": "normal",
+              "initialState": "normal"
+            },
+            {
+              "id": "obj_faaf7b29-8e38-485a-a584-190a8e44e726",
+              "name": "Text Box 19",
+              "type": "text",
+              "style": {
+                "fill": "#0b5d6b",
+                "fillImage": null,
+                "fillTexture": null,
+                "fillGradient": null,
+                "fillTextureImage": null
+              },
+              "locked": false,
+              "states": [
+                {
+                  "id": "state_6603e293-e780-4258-9dcd-0624d9b65524",
+                  "name": "normal",
+                  "style": {},
+                  "isDefault": true
+                }
+              ],
+              "timing": {
+                "exit": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "startMs": 0,
+                "emphasis": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "entrance": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "durationMs": 25000,
+                "motionPath": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                }
+              },
+              "content": {
+                "bold": true,
+                "fill": "#0b5d6b",
+                "html": "<p>Release</p>",
+                "text": "Release",
+                "align": "center",
+                "color": "#ffffff",
+                "label": "Release",
+                "fontSize": 20,
+                "fillImage": null,
+                "textAlign": "center",
+                "fontFamily": "Open Sans",
+                "fontWeight": "bold",
+                "fillTexture": null,
+                "fillGradient": null,
+                "verticalAlign": "middle",
+                "fillTextureImage": null
+              },
+              "visible": true,
+              "parentId": null,
+              "triggers": [],
+              "transform": {
+                "x": 480,
+                "y": 190,
+                "width": 200,
+                "height": 64,
+                "zIndex": 3,
+                "opacity": 1,
+                "rotation": 0
+              },
+              "currentState": "normal",
+              "initialState": "normal"
+            },
+            {
+              "id": "obj_ec651de0-c3a8-48dd-8e13-def0961afdd2",
+              "name": "Image 8",
+              "type": "image",
+              "style": {},
+              "locked": false,
+              "states": [
+                {
+                  "id": "state_0491afbe-ea05-487f-9e45-f07f1b6e55bb",
+                  "name": "normal",
+                  "style": {},
+                  "isDefault": true
+                }
+              ],
+              "timing": {
+                "exit": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "startMs": 0,
+                "emphasis": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "entrance": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "durationMs": 25000,
+                "motionPath": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                }
+              },
+              "content": {
+                "alt": "truck_FFFFFF.png",
+                "src": "https://athena-user-assets.s3.eu-north-1.amazonaws.com/allAthenaAssets/5327e285-267e-4b76-a678-46fe006f416f.png",
+                "is360": false,
+                "assetId": "5a01e2b3-bf3c-4864-9c08-9099c94f74ca"
+              },
+              "visible": true,
+              "parentId": null,
+              "triggers": [],
+              "transform": {
+                "x": 496,
+                "y": 206,
+                "width": 32,
+                "height": 32,
+                "zIndex": 4,
                 "opacity": 1,
                 "rotation": 0
               },
@@ -2916,14 +3807,38 @@
           "name": "L_Stop",
           "objects": [
             {
-              "id": "obj_3f6faf02-c3cd-4c90-8534-1a59353f06aa",
-              "name": "Text Box 8",
+              "id": "obj_2190a4fc-9efd-4734-b4ae-f86519a93fac",
+              "name": "Text Box 20",
               "type": "text",
-              "style": {},
+              "style": {
+                "fill": "#f4faf9",
+                "stroke": "#0b5d6b",
+                "fillImage": null,
+                "strokeCap": "round",
+                "strokeDash": null,
+                "strokeJoin": "round",
+                "cornerRadii": {
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomLeft": 0,
+                  "bottomRight": 0
+                },
+                "fillTexture": null,
+                "strokeWidth": 1.5,
+                "cornerRadius": 0,
+                "effectShadow": null,
+                "fillGradient": null,
+                "strokeGradient": null,
+                "cornerRadiusMode": "uniform",
+                "cornerUsePercent": false,
+                "fillTextureImage": null,
+                "strokeTransparency": 0,
+                "fillSlideBackground": false
+              },
               "locked": false,
               "states": [
                 {
-                  "id": "state_da52d736-737f-4434-940a-aea520aa5f5e",
+                  "id": "state_21c24a89-0711-4c0e-9f45-de3db697f69d",
                   "name": "normal",
                   "style": {},
                   "isDefault": true
@@ -2954,26 +3869,57 @@
                 }
               },
               "content": {
-                "fill": "#e4f2ec",
-                "html": "<p><span style=\"color: rgb(19, 78, 74);\">Anyone can stop. Stop first, ask second.</span></p><p><span style=\"color: rgb(19, 78, 74);\">• If something is not right, nothing moves.</span></p><p><span style=\"color: rgb(19, 78, 74);\">• You are never blamed for a stop made in good faith.</span></p>",
-                "text": "Anyone can stop. Stop first, ask second.\n\n• If something is not right, nothing moves.\n\n• You are never blamed for a stop made in good faith.",
+                "fill": "#f4faf9",
+                "html": "<p><span style=\"color: rgb(19, 78, 74); font-family: &quot;Open Sans&quot;; font-size: 22px;\"><strong>Stop</strong></span></p><p><span style=\"color: rgb(19, 78, 74); font-family: &quot;Open Sans&quot;; font-size: 20px;\">Anyone can stop. Stop first, ask second.</span></p><p><span style=\"color: rgb(19, 78, 74); font-family: &quot;Open Sans&quot;; font-size: 20px;\">• If something is not right, nothing moves.</span></p><p><span style=\"color: rgb(19, 78, 74); font-family: &quot;Open Sans&quot;; font-size: 20px;\">• You are never blamed for a stop made in good faith.</span></p>",
+                "text": "Stop\n\nAnyone can stop. Stop first, ask second.\n\n• If something is not right, nothing moves.\n\n• You are never blamed for a stop made in good faith.",
                 "color": "#134e4a",
-                "label": "Anyone can stop. Stop first, ask second.\n\n• If something is not right, nothing moves.\n\n• You are never blamed for a stop made in good faith.",
-                "fontSize": 20,
+                "label": "Stop\n\nAnyone can stop. Stop first, ask second.\n\n• If something is not right, nothing moves.\n\n• You are never blamed for a stop made in good faith.",
+                "stroke": "#0b5d6b",
+                "autofit": "fixed",
+                "fontSize": 22,
                 "fillImage": null,
+                "strokeCap": "round",
                 "fontFamily": "Open Sans",
+                "paddingTop": 22,
+                "strokeDash": null,
+                "strokeJoin": "round",
+                "cornerRadii": {
+                  "topLeft": 0,
+                  "topRight": 0,
+                  "bottomLeft": 0,
+                  "bottomRight": 0
+                },
                 "fillTexture": null,
+                "paddingLeft": 30,
+                "strokeWidth": 1.5,
+                "cornerRadius": 0,
+                "effectShadow": null,
                 "fillGradient": null,
-                "fillTextureImage": null
+                "paddingRight": 24,
+                "paddingBottom": 5,
+                "textDirection": "ltr",
+                "verticalAlign": "top",
+                "pictureRecolor": "none",
+                "strokeGradient": null,
+                "pictureContrast": 0,
+                "cornerRadiusMode": "uniform",
+                "cornerUsePercent": false,
+                "fillTextureImage": null,
+                "overflowHandling": "scroll",
+                "pictureBlendMode": "normal",
+                "pictureBlendColor": "#5b9bd5",
+                "pictureBrightness": 0,
+                "strokeTransparency": 0,
+                "fillSlideBackground": false
               },
               "visible": true,
               "parentId": null,
               "triggers": [],
               "transform": {
                 "x": 40,
-                "y": 250,
-                "width": 840,
-                "height": 95,
+                "y": 276,
+                "width": 900,
+                "height": 300,
                 "zIndex": 0,
                 "opacity": 1,
                 "rotation": 0
@@ -2982,11 +3928,11 @@
               "initialState": "normal"
             },
             {
-              "id": "obj_18fe9a4e-7b34-42a2-9c81-f251f75978d4",
-              "name": "Text Box 9",
+              "id": "obj_2f087ac4-11d4-43c1-bf87-0a8ff6aebdb8",
+              "name": "Text Box 21",
               "type": "text",
               "style": {
-                "fill": "#e6f4f1",
+                "fill": "#0b5d6b",
                 "fillImage": null,
                 "fillTexture": null,
                 "fillGradient": null,
@@ -2995,7 +3941,7 @@
               "locked": false,
               "states": [
                 {
-                  "id": "state_a633cdae-55b9-4161-a3ba-72071af2b734",
+                  "id": "state_b969f635-5cb8-4082-97ed-80ab7874ff32",
                   "name": "normal",
                   "style": {},
                   "isDefault": true
@@ -3027,10 +3973,10 @@
               },
               "content": {
                 "bold": true,
-                "fill": "#e6f4f1",
-                "html": "<p><span style=\"color: rgb(14, 116, 144); font-family: &quot;Open Sans&quot;; font-size: 18px;\"><strong>Company practice</strong></span></p>",
+                "fill": "#0b5d6b",
+                "html": "<p><span style=\"color: rgb(255, 255, 255); font-family: &quot;Open Sans&quot;; font-size: 18px;\"><strong>Company practice</strong></span></p>",
                 "text": "Company practice",
-                "color": "#0e7490",
+                "color": "#ffffff",
                 "label": "Company practice",
                 "fontSize": 18,
                 "fillImage": null,
@@ -3044,11 +3990,221 @@
               "parentId": null,
               "triggers": [],
               "transform": {
-                "x": 60,
-                "y": 395,
-                "width": 230,
-                "height": 43,
+                "x": 70,
+                "y": 524,
+                "width": 210,
+                "height": 36,
                 "zIndex": 1,
+                "opacity": 1,
+                "rotation": 0
+              },
+              "currentState": "normal",
+              "initialState": "normal"
+            },
+            {
+              "id": "obj_9237733a-65c4-4933-beb9-f4b01789e324",
+              "name": "Text Box 22",
+              "type": "text",
+              "style": {
+                "fill": "#f4faf9",
+                "fillImage": null,
+                "fillTexture": null,
+                "fillGradient": null,
+                "fillTextureImage": null
+              },
+              "locked": false,
+              "states": [
+                {
+                  "id": "state_0b25cbb4-4936-4985-88c3-3d4c6ddd3396",
+                  "name": "normal",
+                  "style": {},
+                  "isDefault": true
+                }
+              ],
+              "timing": {
+                "exit": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "startMs": 0,
+                "emphasis": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "entrance": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "durationMs": 25000,
+                "motionPath": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                }
+              },
+              "content": {
+                "bold": false,
+                "fill": "#f4faf9",
+                "html": "<p>Pest Academy procedure, not a legal requirement.</p>",
+                "text": "Pest Academy procedure, not a legal requirement.",
+                "color": "#222a35",
+                "label": "Pest Academy procedure, not a legal requirement.",
+                "fontSize": 18,
+                "fillImage": null,
+                "fontFamily": "Open Sans",
+                "fontWeight": "normal",
+                "fillTexture": null,
+                "fillGradient": null,
+                "fillTextureImage": null
+              },
+              "visible": true,
+              "parentId": null,
+              "triggers": [],
+              "transform": {
+                "x": 290,
+                "y": 524,
+                "width": 630,
+                "height": 41,
+                "zIndex": 2,
+                "opacity": 1,
+                "rotation": 0
+              },
+              "currentState": "normal",
+              "initialState": "normal"
+            },
+            {
+              "id": "obj_97ff7c6e-5bcd-4e8b-8e6f-14bbc6c19ddf",
+              "name": "Text Box 23",
+              "type": "text",
+              "style": {
+                "fill": "#0b5d6b",
+                "fillImage": null,
+                "fillTexture": null,
+                "fillGradient": null,
+                "fillTextureImage": null
+              },
+              "locked": false,
+              "states": [
+                {
+                  "id": "state_fa637108-72b0-4542-bb0b-07cf456d846d",
+                  "name": "normal",
+                  "style": {},
+                  "isDefault": true
+                }
+              ],
+              "timing": {
+                "exit": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "startMs": 0,
+                "emphasis": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "entrance": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "durationMs": 25000,
+                "motionPath": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                }
+              },
+              "content": {
+                "bold": true,
+                "fill": "#0b5d6b",
+                "html": "<p>Stop</p>",
+                "text": "Stop",
+                "align": "center",
+                "color": "#ffffff",
+                "label": "Stop",
+                "fontSize": 20,
+                "fillImage": null,
+                "textAlign": "center",
+                "fontFamily": "Open Sans",
+                "fontWeight": "bold",
+                "fillTexture": null,
+                "fillGradient": null,
+                "verticalAlign": "middle",
+                "fillTextureImage": null
+              },
+              "visible": true,
+              "parentId": null,
+              "triggers": [],
+              "transform": {
+                "x": 700,
+                "y": 190,
+                "width": 200,
+                "height": 64,
+                "zIndex": 3,
+                "opacity": 1,
+                "rotation": 0
+              },
+              "currentState": "normal",
+              "initialState": "normal"
+            },
+            {
+              "id": "obj_08eaceb8-1746-48f2-b8d0-2be018bf87a8",
+              "name": "Image 9",
+              "type": "image",
+              "style": {},
+              "locked": false,
+              "states": [
+                {
+                  "id": "state_278d62ae-261d-4294-868a-5ffc05e972c6",
+                  "name": "normal",
+                  "style": {},
+                  "isDefault": true
+                }
+              ],
+              "timing": {
+                "exit": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "startMs": 0,
+                "emphasis": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "entrance": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                },
+                "durationMs": 25000,
+                "motionPath": {
+                  "type": "none",
+                  "delayMs": 0,
+                  "durationMs": 0
+                }
+              },
+              "content": {
+                "alt": "hand-stop_FFFFFF.png",
+                "src": "https://athena-user-assets.s3.eu-north-1.amazonaws.com/allAthenaAssets/83d78261-2746-44da-9ef2-0af4205e540d.png",
+                "is360": false,
+                "assetId": "7660734a-57bd-4156-a3ec-c4722a6fe6dc"
+              },
+              "visible": true,
+              "parentId": null,
+              "triggers": [],
+              "transform": {
+                "x": 716,
+                "y": 206,
+                "width": 32,
+                "height": 32,
+                "zIndex": 4,
                 "opacity": 1,
                 "rotation": 0
               },
@@ -3138,6 +4294,33 @@
           "condition": null,
           "variableId": null,
           "elseActions": []
+        },
+        {
+          "id": "trigger_1d199205-3ed3-4c4e-b760-d1afbfda55f1",
+          "name": "Change state of",
+          "event": "variableChange",
+          "order": 3,
+          "actions": [
+            {
+              "type": "changeState",
+              "objectId": "obj_ff33a049-0c91-4470-a6de-33d916a174d2",
+              "stateName": "hidden"
+            }
+          ],
+          "enabled": true,
+          "condition": {
+            "kind": "and",
+            "children": [
+              {
+                "kind": "leaf",
+                "value": 4,
+                "operator": "eq",
+                "variableId": "var_715730f4-3749-4ee8-a621-8ab566c64adf"
+              }
+            ]
+          },
+          "variableId": "var_715730f4-3749-4ee8-a621-8ab566c64adf",
+          "elseActions": []
         }
       ],
       "baseLayer": {
@@ -3185,11 +4368,11 @@
             },
             "content": {
               "bold": true,
-              "html": "<p><span style=\"color: rgb(14, 116, 144); font-family: &quot;Open Sans&quot;; font-size: 18px;\"><strong>YOUR ROLE</strong></span></p>",
+              "html": "<p><span style=\"color: rgb(14, 116, 144); font-family: &quot;Open Sans&quot;; font-size: 16px;\"><strong>YOUR ROLE</strong></span></p>",
               "text": "YOUR ROLE",
               "color": "#0e7490",
               "label": "YOUR ROLE",
-              "fontSize": 18,
+              "fontSize": 16,
               "fontFamily": "Open Sans",
               "fontWeight": "bold"
             },
@@ -3198,9 +4381,9 @@
             "triggers": [],
             "transform": {
               "x": 40,
-              "y": 28,
+              "y": 36,
               "width": 500,
-              "height": 26,
+              "height": 28,
               "zIndex": 0,
               "opacity": 1,
               "rotation": 0
@@ -3248,11 +4431,11 @@
             },
             "content": {
               "bold": true,
-              "html": "<p><span style=\"color: rgb(14, 116, 144); font-family: &quot;Open Sans&quot;; font-size: 32px;\"><strong>Four decisions you own</strong></span></p>",
+              "html": "<p><span style=\"color: rgb(14, 116, 144); font-family: &quot;Open Sans&quot;; font-size: 36px;\"><strong>Four decisions you own</strong></span></p>",
               "text": "Four decisions you own",
               "color": "#0e7490",
               "label": "Four decisions you own",
-              "fontSize": 32,
+              "fontSize": 36,
               "fontFamily": "Open Sans",
               "fontWeight": "bold"
             },
@@ -3261,9 +4444,9 @@
             "triggers": [],
             "transform": {
               "x": 40,
-              "y": 62,
-              "width": 840,
-              "height": 45,
+              "y": 64,
+              "width": 900,
+              "height": 49,
               "zIndex": 1,
               "opacity": 1,
               "rotation": 0
@@ -3322,8 +4505,8 @@
             "triggers": [],
             "transform": {
               "x": 40,
-              "y": 122,
-              "width": 860,
+              "y": 126,
+              "width": 900,
               "height": 28,
               "zIndex": 2,
               "opacity": 1,
@@ -3336,7 +4519,13 @@
             "id": "obj_1b4a745e-1576-4528-bd37-ae491332c3e5",
             "name": "Text Box 4",
             "type": "text",
-            "style": {},
+            "style": {
+              "fill": "#e6f4f1",
+              "fillImage": null,
+              "fillTexture": null,
+              "fillGradient": null,
+              "fillTextureImage": null
+            },
             "locked": false,
             "states": [
               {
@@ -3344,6 +4533,21 @@
                 "name": "normal",
                 "style": {},
                 "isDefault": true
+              },
+              {
+                "id": "state_8a488b2d-cf41-4de5-b5fc-42a6d19c1bf3",
+                "name": "visited",
+                "style": {
+                  "fill": "#bfe3dc",
+                  "fillImage": null,
+                  "fillTexture": null,
+                  "fillGradient": null,
+                  "fillTextureImage": null
+                },
+                "content": {
+                  "fill": "#bfe3dc"
+                },
+                "isDefault": false
               }
             ],
             "timing": {
@@ -3387,19 +4591,20 @@
             },
             "content": {
               "bold": true,
-              "fill": "#e4f2ec",
-              "html": "<p style=\"text-align: center;\"><span style=\"color: rgb(14, 116, 144); font-family: &quot;Open Sans&quot;; font-size: 22px;\"><strong>Prepare</strong></span></p>",
+              "fill": "#e6f4f1",
+              "html": "<p style=\"text-align: center;\"><span style=\"color: rgb(14, 116, 144); font-family: &quot;Open Sans&quot;; font-size: 20px;\"><strong>Prepare</strong></span></p>",
               "text": "Prepare",
               "align": "center",
               "color": "#0e7490",
               "label": "Prepare",
-              "fontSize": 22,
+              "fontSize": 20,
               "fillImage": null,
               "textAlign": "center",
               "fontFamily": "Open Sans",
               "fontWeight": "bold",
               "fillTexture": null,
               "fillGradient": null,
+              "verticalAlign": "middle",
               "fillTextureImage": null
             },
             "visible": true,
@@ -3469,21 +4674,27 @@
             ],
             "transform": {
               "x": 40,
-              "y": 178,
-              "width": 205,
-              "height": 56,
+              "y": 190,
+              "width": 200,
+              "height": 64,
               "zIndex": 3,
               "opacity": 1,
               "rotation": 0
             },
-            "currentState": "normal",
+            "currentState": "visited",
             "initialState": "normal"
           },
           {
             "id": "obj_d1493cd0-7fe7-4a2f-8955-bfa40a0cd13c",
             "name": "Text Box 5",
             "type": "text",
-            "style": {},
+            "style": {
+              "fill": "#e6f4f1",
+              "fillImage": null,
+              "fillTexture": null,
+              "fillGradient": null,
+              "fillTextureImage": null
+            },
             "locked": false,
             "states": [
               {
@@ -3491,6 +4702,21 @@
                 "name": "normal",
                 "style": {},
                 "isDefault": true
+              },
+              {
+                "id": "state_436674b0-8130-402e-8a6f-88d416200cf6",
+                "name": "visited",
+                "style": {
+                  "fill": "#bfe3dc",
+                  "fillImage": null,
+                  "fillTexture": null,
+                  "fillGradient": null,
+                  "fillTextureImage": null
+                },
+                "content": {
+                  "fill": "#bfe3dc"
+                },
+                "isDefault": false
               }
             ],
             "timing": {
@@ -3534,19 +4760,20 @@
             },
             "content": {
               "bold": true,
-              "fill": "#e4f2ec",
-              "html": "<p style=\"text-align: center;\"><span style=\"color: rgb(14, 116, 144); font-family: &quot;Open Sans&quot;; font-size: 22px;\"><strong>Check</strong></span></p>",
+              "fill": "#e6f4f1",
+              "html": "<p style=\"text-align: center;\"><span style=\"color: rgb(14, 116, 144); font-family: &quot;Open Sans&quot;; font-size: 20px;\"><strong>Check</strong></span></p>",
               "text": "Check",
               "align": "center",
               "color": "#0e7490",
               "label": "Check",
-              "fontSize": 22,
+              "fontSize": 20,
               "fillImage": null,
               "textAlign": "center",
               "fontFamily": "Open Sans",
               "fontWeight": "bold",
               "fillTexture": null,
               "fillGradient": null,
+              "verticalAlign": "middle",
               "fillTextureImage": null
             },
             "visible": true,
@@ -3615,22 +4842,28 @@
               }
             ],
             "transform": {
-              "x": 255,
-              "y": 178,
-              "width": 205,
-              "height": 56,
+              "x": 260,
+              "y": 190,
+              "width": 200,
+              "height": 64,
               "zIndex": 4,
               "opacity": 1,
               "rotation": 0
             },
-            "currentState": "normal",
+            "currentState": "visited",
             "initialState": "normal"
           },
           {
             "id": "obj_42d026b5-72f2-4d7f-ba8b-48639f0ac945",
             "name": "Text Box 6",
             "type": "text",
-            "style": {},
+            "style": {
+              "fill": "#e6f4f1",
+              "fillImage": null,
+              "fillTexture": null,
+              "fillGradient": null,
+              "fillTextureImage": null
+            },
             "locked": false,
             "states": [
               {
@@ -3638,6 +4871,21 @@
                 "name": "normal",
                 "style": {},
                 "isDefault": true
+              },
+              {
+                "id": "state_bcd831f3-1599-4585-8b94-d3b6b147c974",
+                "name": "visited",
+                "style": {
+                  "fill": "#bfe3dc",
+                  "fillImage": null,
+                  "fillTexture": null,
+                  "fillGradient": null,
+                  "fillTextureImage": null
+                },
+                "content": {
+                  "fill": "#bfe3dc"
+                },
+                "isDefault": false
               }
             ],
             "timing": {
@@ -3681,19 +4929,20 @@
             },
             "content": {
               "bold": true,
-              "fill": "#e4f2ec",
-              "html": "<p style=\"text-align: center;\"><span style=\"color: rgb(14, 116, 144); font-family: &quot;Open Sans&quot;; font-size: 22px;\"><strong>Release</strong></span></p>",
+              "fill": "#e6f4f1",
+              "html": "<p style=\"text-align: center;\"><span style=\"color: rgb(14, 116, 144); font-family: &quot;Open Sans&quot;; font-size: 20px;\"><strong>Release</strong></span></p>",
               "text": "Release",
               "align": "center",
               "color": "#0e7490",
               "label": "Release",
-              "fontSize": 22,
+              "fontSize": 20,
               "fillImage": null,
               "textAlign": "center",
               "fontFamily": "Open Sans",
               "fontWeight": "bold",
               "fillTexture": null,
               "fillGradient": null,
+              "verticalAlign": "middle",
               "fillTextureImage": null
             },
             "visible": true,
@@ -3762,22 +5011,28 @@
               }
             ],
             "transform": {
-              "x": 470,
-              "y": 178,
-              "width": 205,
-              "height": 56,
+              "x": 480,
+              "y": 190,
+              "width": 200,
+              "height": 64,
               "zIndex": 5,
               "opacity": 1,
               "rotation": 0
             },
-            "currentState": "normal",
+            "currentState": "visited",
             "initialState": "normal"
           },
           {
             "id": "obj_79ea25b9-153a-4cfc-9c77-b2d160a680b0",
             "name": "Text Box 7",
             "type": "text",
-            "style": {},
+            "style": {
+              "fill": "#e6f4f1",
+              "fillImage": null,
+              "fillTexture": null,
+              "fillGradient": null,
+              "fillTextureImage": null
+            },
             "locked": false,
             "states": [
               {
@@ -3785,6 +5040,21 @@
                 "name": "normal",
                 "style": {},
                 "isDefault": true
+              },
+              {
+                "id": "state_ebcbd124-e96f-42f0-9ec3-fc01d433b12d",
+                "name": "visited",
+                "style": {
+                  "fill": "#bfe3dc",
+                  "fillImage": null,
+                  "fillTexture": null,
+                  "fillGradient": null,
+                  "fillTextureImage": null
+                },
+                "content": {
+                  "fill": "#bfe3dc"
+                },
+                "isDefault": false
               }
             ],
             "timing": {
@@ -3828,19 +5098,20 @@
             },
             "content": {
               "bold": true,
-              "fill": "#e4f2ec",
-              "html": "<p style=\"text-align: center;\"><span style=\"color: rgb(14, 116, 144); font-family: &quot;Open Sans&quot;; font-size: 22px;\"><strong>Stop</strong></span></p>",
+              "fill": "#e6f4f1",
+              "html": "<p style=\"text-align: center;\"><span style=\"color: rgb(14, 116, 144); font-family: &quot;Open Sans&quot;; font-size: 20px;\"><strong>Stop</strong></span></p>",
               "text": "Stop",
               "align": "center",
               "color": "#0e7490",
               "label": "Stop",
-              "fontSize": 22,
+              "fontSize": 20,
               "fillImage": null,
               "textAlign": "center",
               "fontFamily": "Open Sans",
               "fontWeight": "bold",
               "fillTexture": null,
               "fillGradient": null,
+              "verticalAlign": "middle",
               "fillTextureImage": null
             },
             "visible": true,
@@ -3909,10 +5180,10 @@
               }
             ],
             "transform": {
-              "x": 685,
-              "y": 178,
-              "width": 205,
-              "height": 56,
+              "x": 700,
+              "y": 190,
+              "width": 200,
+              "height": 64,
               "zIndex": 6,
               "opacity": 1,
               "rotation": 0
@@ -4092,19 +5363,19 @@
               }
             },
             "content": {
-              "alt": "user",
-              "src": "https://api.iconify.design/mdi/user.svg?color=%23111111",
+              "alt": "user_0B5D6B.png",
+              "src": "https://athena-user-assets.s3.eu-north-1.amazonaws.com/allAthenaAssets/c91c4026-b7df-44c8-9a09-93361c421584.png",
               "is360": false,
-              "assetId": null
+              "assetId": "6bd143cc-b139-4a1e-8ca7-cd06fbe52539"
             },
             "visible": true,
             "parentId": null,
             "triggers": [],
             "transform": {
-              "x": 50,
-              "y": 188,
-              "width": 36,
-              "height": 36,
+              "x": 56,
+              "y": 206,
+              "width": 32,
+              "height": 32,
               "zIndex": 9,
               "opacity": 1,
               "rotation": 0
@@ -4151,19 +5422,19 @@
               }
             },
             "content": {
-              "alt": "magnifier bold",
-              "src": "https://api.iconify.design/solar/magnifier-bold.svg?color=%23111111",
+              "alt": "magnifier-bold_0B5D6B.png",
+              "src": "https://athena-user-assets.s3.eu-north-1.amazonaws.com/allAthenaAssets/0ddf25ca-049c-4fed-88e8-60e7feba0462.png",
               "is360": false,
-              "assetId": null
+              "assetId": "0b1a26e9-5e0d-4b88-8161-27399723f8e9"
             },
             "visible": true,
             "parentId": null,
             "triggers": [],
             "transform": {
-              "x": 265,
-              "y": 188,
-              "width": 36,
-              "height": 36,
+              "x": 276,
+              "y": 206,
+              "width": 32,
+              "height": 32,
               "zIndex": 10,
               "opacity": 1,
               "rotation": 0
@@ -4210,19 +5481,19 @@
               }
             },
             "content": {
-              "alt": "truck",
-              "src": "https://api.iconify.design/mdi/truck.svg?color=%23111111",
+              "alt": "truck_0B5D6B.png",
+              "src": "https://athena-user-assets.s3.eu-north-1.amazonaws.com/allAthenaAssets/4acd23bd-af47-40a5-a46a-de4efe7e5fe2.png",
               "is360": false,
-              "assetId": null
+              "assetId": "ae9bf8b2-8cf5-4a06-b872-b51aac8fd662"
             },
             "visible": true,
             "parentId": null,
             "triggers": [],
             "transform": {
-              "x": 480,
-              "y": 188,
-              "width": 36,
-              "height": 36,
+              "x": 496,
+              "y": 206,
+              "width": 32,
+              "height": 32,
               "zIndex": 11,
               "opacity": 1,
               "rotation": 0
@@ -4269,19 +5540,19 @@
               }
             },
             "content": {
-              "alt": "hand",
-              "src": "https://api.iconify.design/mdi/hand.svg?color=%23111111",
+              "alt": "hand-stop_0B5D6B.png",
+              "src": "https://athena-user-assets.s3.eu-north-1.amazonaws.com/allAthenaAssets/6ab9441a-aef0-4b8c-ac6d-7774b331f352.png",
               "is360": false,
-              "assetId": null
+              "assetId": "4e2a43c0-f375-4f58-908f-7d6744268db3"
             },
             "visible": true,
             "parentId": null,
             "triggers": [],
             "transform": {
-              "x": 695,
-              "y": 188,
-              "width": 36,
-              "height": 36,
+              "x": 716,
+              "y": 206,
+              "width": 32,
+              "height": 32,
               "zIndex": 12,
               "opacity": 1,
               "rotation": 0
@@ -4328,11 +5599,11 @@
               }
             },
             "content": {
-              "html": "<p>Select all 4 tabs to continue.</p>",
+              "html": "<p><span style=\"font-size: 18px;\">Select all 4 tabs to continue.</span></p>",
               "text": "Select all 4 tabs to continue.",
               "color": "#0e7490",
               "label": "Select all 4 tabs to continue.",
-              "fontSize": 20,
+              "fontSize": 18,
               "fontFamily": "Open Sans"
             },
             "visible": true,
@@ -4340,9 +5611,9 @@
             "triggers": [],
             "transform": {
               "x": 40,
-              "y": 460,
-              "width": 320,
-              "height": 42,
+              "y": 598,
+              "width": 700,
+              "height": 26,
               "zIndex": 13,
               "opacity": 1,
               "rotation": 0
@@ -9485,7 +10756,7 @@
               "x": 40,
               "y": 48,
               "width": 1200,
-              "height": 37,
+              "height": 26,
               "zIndex": 1,
               "opacity": 1,
               "rotation": 0
@@ -10273,7 +11544,7 @@
               "x": 90,
               "y": 545,
               "width": 800,
-              "height": 37,
+              "height": 28,
               "zIndex": 15,
               "opacity": 1,
               "rotation": 0
@@ -24330,7 +25601,7 @@
               "x": 60,
               "y": 110,
               "width": 680,
-              "height": 54,
+              "height": 26,
               "zIndex": 3,
               "opacity": 1,
               "rotation": 0
@@ -24452,7 +25723,7 @@
               "x": 60,
               "y": 385,
               "width": 680,
-              "height": 48,
+              "height": 26,
               "zIndex": 5,
               "opacity": 1,
               "rotation": 0
